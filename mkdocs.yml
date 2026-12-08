@@ -7,12 +7,12 @@ theme:
   name: material
   language: ko
   features:
-    - navigation.tabs          # 상단 탭 : 과목별
+    - navigation.tabs # 상단 탭 : 과목별
     - navigation.sections
-    - navigation.top           # 맨 위로 버튼
-    - navigation.footer        # 이전/다음 주차 버튼
+    - navigation.top # 맨 위로 버튼
+    - navigation.footer # 이전/다음 주차 버튼
     - navigation.indexes
-    - content.code.copy        # 코드 복사 버튼
+    - content.code.copy # 코드 복사 버튼
     - search.highlight
   palette:
     - scheme: default
@@ -36,8 +36,8 @@ plugins:
       lang: ko
 
 markdown_extensions:
-  - admonition               # !!! tip, !!! warning 같은 박스
-  - pymdownx.details         # ??? 접히는 박스
+  - admonition # !!! tip, !!! warning 같은 박스
+  - pymdownx.details # ??? 접히는 박스
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -47,14 +47,14 @@ markdown_extensions:
       alternate_style: true
   - pymdownx.tasklist:
       custom_checkbox: true
-  - pymdownx.keys            # ++ctrl+s++ 같은 키보드 표시
+  - pymdownx.keys # ++ctrl+s++ 같은 키보드 표시
   - pymdownx.highlight
   - pymdownx.inlinehilite
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.blocks.caption  # 이미지 아래 설명 (/// caption)
-  - attr_list                # 버튼, 이미지 크기 지정
+  - pymdownx.blocks.caption # 이미지 아래 설명 (/// caption)
+  - attr_list # 버튼, 이미지 크기 지정
   - md_in_html
   - tables
   - toc:
@@ -68,3 +68,4 @@ nav:
   - 유니티 3D:
       - unity-3d/index.md
       - 1주차 · 3D 시작과 캐릭터: unity-3d/week01.md
+      - 2주차 · 플레이어 이동: unity-3d/week02.md
