@@ -1,0 +1,33 @@
+/* 교안 이미지 : 둥근 모서리 + 그림자 */
+.md-typeset img {
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* 이미지 아래 설명 글 */
+.md-typeset figure figcaption {
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 단계 번호 제목을 조금 더 눈에 띄게 */
+.md-typeset h2 {
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  padding-bottom: 0.2em;
+}
+
+/* GIF 들어갈 자리 표시 */
+.md-typeset .admonition.gif,
+.md-typeset details.gif {
+  border-color: #ff9100;
+}
+.md-typeset .gif > .admonition-title,
+.md-typeset .gif > summary {
+  background-color: rgba(255, 145, 0, 0.1);
+}
+.md-typeset .gif > .admonition-title::before,
+.md-typeset .gif > summary::before {
+  background-color: #ff9100;
+  -webkit-mask-image: var(--md-admonition-icon--example);
+          mask-image: var(--md-admonition-icon--example);
+}

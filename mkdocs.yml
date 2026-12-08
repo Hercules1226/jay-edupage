@@ -1,0 +1,70 @@
+site_name: 코딩 수업 교안
+site_description: 선재 선생님의 코딩 수업 교안 모음
+# 깃허브 페이지 주소가 정해지면 아래 주석을 풀고 적어 주세요
+# site_url: https://<깃허브아이디>.github.io/<저장소이름>/
+
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.tabs          # 상단 탭 : 과목별
+    - navigation.sections
+    - navigation.top           # 맨 위로 버튼
+    - navigation.footer        # 이전/다음 주차 버튼
+    - navigation.indexes
+    - content.code.copy        # 코드 복사 버튼
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 어두운 화면으로
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 밝은 화면으로
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+
+plugins:
+  - search:
+      lang: ko
+
+markdown_extensions:
+  - admonition               # !!! tip, !!! warning 같은 박스
+  - pymdownx.details         # ??? 접히는 박스
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.keys            # ++ctrl+s++ 같은 키보드 표시
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.blocks.caption  # 이미지 아래 설명 (/// caption)
+  - attr_list                # 버튼, 이미지 크기 지정
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 홈: index.md
+  - 유니티 3D:
+      - unity-3d/index.md
+      - 1주차 · 3D 시작과 캐릭터: unity-3d/week01.md
